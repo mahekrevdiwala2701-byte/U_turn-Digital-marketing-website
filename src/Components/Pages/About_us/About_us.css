@@ -1,0 +1,357 @@
+/* .about_section,.digital_section {
+  padding-top: 5.5rem;
+  padding-left: 4rem;
+  padding-right: 4rem;
+  background-color: black;
+  /* overflow: hidden; 
+} */
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap');
+
+body, p {
+  font-family: 'Open Sans', sans-serif !important;
+}
+
+
+.back_img_container {
+  position: relative;
+  width: 100%;
+  height: 30rem;
+  overflow: hidden;
+}
+
+.back_img {
+  background-image: url('../../../assets/cover.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  border: 3px solid black;
+}
+
+.back_img::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(30, 2, 2, 0.6), rgba(26, 25, 25, 0.3));
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  z-index: 1;
+}
+
+.hover_text {
+  position: absolute;
+  top: 60%;
+  left:15%;
+  transform: translate(-50%, -50%);
+  font-size: 2.5rem;
+  color: white;
+  font-weight: bold;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.back_img_container:hover .hover_text {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+
+.back_img_container:hover .back_img::after {
+  opacity: 1;
+}
+
+.digital_left{
+    border:40px solid #040b18;
+    background: linear-gradient(135deg, rgba(220, 218, 210, 0.05), rgba(160, 145, 145, 0.03));
+    color: black;
+}
+
+.digital_section .row{
+  margin: 0;
+  padding: 0  ;
+}
+
+.digital_section{
+    text-align: justify;
+    overflow: hidden;
+    /* background-color: #040b18; */
+}
+
+.heading_2{
+  color: #ffcc00 !important;
+}
+
+.digital_right{
+    padding: 0 ;
+}
+
+
+.digital_section img{
+    height:35rem;
+    width: 100%;
+    object-fit: cover;
+    /* background: linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.5)); */
+    /* border-radius: 10px; */
+}
+
+.digital_left h1{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    text-align: left;
+    /* max-width: 10rem; */
+}
+
+.digital_left hr{
+  width: 6rem;              
+  height: 0.2rem;            
+  background-color: #ffcc00; 
+  border: none;
+  border-radius: 3px;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.left_text{
+    margin-top: 6.5rem;
+    margin-left: 5rem;
+    margin-right: 5rem;
+    margin-bottom: 4rem;
+}
+
+.left_text p{    
+    font-family: 'Georgia', serif;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #e0e0e0;
+    max-width: 30rem;
+}
+
+.left_text h5{
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    padding-bottom: 1.5rem;
+    font-weight: 550;
+}
+
+.breadcrumb{
+  font-size: 1.5rem;
+}
+
+.breadcrumb-item.active,.breadcrumb a{
+  color: #040b18;
+}
+
+@media(max-width:1440px)
+{
+    .digital_right .strategy_img{
+        height: 40rem;
+    }
+}
+
+@media(max-width:1024px)
+{
+  .digital_left .left_text{
+    margin: 3rem;
+  }
+  .hover_text{
+    left: 20%;
+  }
+}
+
+@media(max-width: 768px) {
+  .digital_right {
+    order: 2; /* Image first */
+  }
+
+  .digital_left { 
+    order: 1; 
+  }
+
+  .digital_section .row {
+    flex-direction: column;
+  }
+
+  .left_text {
+    margin: 2rem 1.5rem;
+  }
+
+  .digital_section img {
+    height: auto;
+    max-height: 400px;
+  }
+  .back_img {
+    height: 23rem;
+  }
+    .back_img_container{
+      height: auto;
+    }
+}
+
+@media(max-width:431px)
+{
+  .hover_text{
+    left: 30%;
+    font-size: 1.5rem;
+  }
+  .digital_section h1{
+    font-size: 1.5rem !important;
+    text-align: justify;
+  }
+  .left_text p{
+    margin-left: 0 !important;
+  }
+  .digital_left hr{ 
+    margin-left: 0 !important;
+  }
+  .back_img_container{
+    height: auto;
+  }
+  .back_img {
+    height: 18rem;
+  }
+  .hover_text .breadcrumb{
+    font-size: 1.1rem;
+  }
+}
+
+@media(max-width:376px)
+{
+  .digital_left .left_text{
+    margin: 1rem;
+  }
+  .hover_text{  
+    left: 35%;
+  }
+}
+
+@media(max-width:321px)
+{
+  .digital_left .left_text{
+    margin: 0.5rem;
+  }
+  .left_text h1{
+    font-size: 1.2rem !important;
+  }
+}
+
+  .our_mission {
+    background-color: #040b18;
+    padding: 4rem 1.5rem;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .expertise-heading {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #ffcc00;
+    margin-bottom: 0.5rem;
+    text-align: center;
+  }
+
+  .mission_hr {
+    width: 6rem;
+    height: 0.25rem;
+    background-color: #ffcc00;
+    border: none;
+    border-radius: 5px;
+    margin: 0 auto 2rem auto;
+  }
+
+  .mission_row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 2rem;
+  }
+
+  .mission_text {
+    flex: 1 1 48%;
+  }
+
+  .mission_text p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #e0e0e0;
+    font-family: 'Georgia', serif;
+    text-align: justify;
+    margin-bottom: 1.2rem;
+  }
+
+  .mission_img_wrap {
+    flex: 1 1 48%;
+  }
+
+  .mission_img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    object-fit: cover;
+  }
+
+  @media (max-width: 768px) {
+    .our_mission {
+      padding: 3rem 2rem;
+    }
+
+    .mission_row {
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .mission_text,
+    .mission_img_wrap {
+      flex: 1 1 100%;
+      width: 100%;
+    }
+
+    .mission_text {
+      text-align: center;
+    }
+
+    .mission_text p {
+      font-size: 1rem;
+      margin-bottom: 1.2rem;
+      text-align: justify;
+      padding: 0 0.5rem;
+    }
+
+    .mission_img {
+      max-height: 320px;
+      border-radius: 0.5rem;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+  }
+
+  @media(max-width:376px)
+  {
+    .our_mission{
+      padding: 0;
+    }
+    .expertise-heading{
+      padding-top: 2rem;
+    }
+  }
+
+.digital_section h1{
+  color: #040b18;
+  font-size: 1.8rem;
+}
+.digital_section p,.digital_section hr{
+  margin-left: 2rem;
+}
+
+
+
+

@@ -1,0 +1,126 @@
+.FB_section .Requirement2 img{
+    margin-top: 0 ;
+}
+
+.FB_section .hover_text{
+    left: 25%;
+}
+
+.FB_section .Requirement1 img{
+    height: 35rem;
+    margin-top: 2rem;
+}
+
+.FB_section .Requirement2 .heading2{
+    margin-top: 2rem;
+}
+
+@media(max-width:1024px)
+{
+    .FB_section .Requirement1 img{
+        margin-left: 2rem;
+        width: 26rem;
+    }
+    .FB_section .Requirement2 .heading2{
+        margin-left: 2rem;
+    }
+    .FB_section .Requirement2 img{
+        margin-top: 4rem;
+        width: 30rem;
+    }
+    .FB_section .hover_text{
+        left: 35%;
+    }
+}
+
+@media(max-width:769px)
+{
+    .FB_section .Requirement1 img{
+        margin-left: 0;
+        width: 20rem;
+        height: 30rem;
+        margin-top: 5rem;
+    }
+    .FB_section .Requirement2 img{
+        width: 23rem;
+        height: 23rem;
+        margin-top: 5rem;
+    }
+    .FB_section .Requirement2 h1,.FB_section .Requirement1 h1{
+        text-align: left;
+        font-size: 1.5rem;
+    }
+    .FB_section .hover_text{
+        left: 38%;
+    }
+    .FB_section .Requirement1 p,.FB_section .Requirement2 p{
+        margin-left: 0;
+    }
+}
+
+@media(max-width:431px)
+{
+    .FB_section .Requirement1 img{
+        width: 25rem;
+        height: 19rem;
+        margin-right: 0;
+    }
+    .FB_section .heading{
+        margin-top: 0;
+        margin-left: 3rem;
+        margin-right: 3rem;
+    }
+    .FB_section .Requirement2 img{
+        margin-left: 1.1rem;
+        margin-top: 0;
+    }
+    .FB_section .Requirement1 h1{
+        font-size: 1.2rem;
+    }
+    .FB_section .Requirement1 p,.FB_section .Requirement2 p{
+        font-size: 0.8rem;
+    }
+    .FB_section button{
+        font-size: 1rem;
+    }
+    .FB_section .faq_section h1{
+        font-size: 1.5rem;
+    }   
+}
+
+@media(max-width:376px)
+{
+    .FB_section .Requirement1 img{
+        width: 20rem;
+        
+        margin-bottom: 0;
+    }
+    .FB_section .heading{
+        margin: 1rem;
+    }
+    .FB_section .Requirement2 img{
+        width: 18rem;
+        height: 15rem;
+        margin: 1rem;
+        margin-left: 2rem;
+    }
+}
+
+@media(max-width:321px)
+{
+    .FB_section .Requirement1 img{
+        width: 19rem;
+        height: 19rem;
+    }
+    .FB_section .Requirement2 img{
+        width: 15rem;
+        height: 15rem;
+        margin-left: 2rem;
+    }
+    .FB_section .Requirement2{
+        padding-bottom: 0;
+    }
+    .FB_section .faq_section h1{
+        font-size: 1.3rem;
+    }
+}

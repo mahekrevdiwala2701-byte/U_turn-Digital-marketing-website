@@ -1,0 +1,133 @@
+.footer_section {
+  background-color: #040b18;
+  border-top: 1px solid rgba(255, 255, 255, 0.8);
+  color: white;
+}
+
+.footer_section .row {
+  margin: 0;
+  padding: 4rem 1rem 2rem 4rem;
+}
+
+.footer_section .logo {
+  width: 10rem;
+  height: 5rem;
+}
+
+.logo_text {
+  margin: 2rem 2rem 0 2rem;
+  text-align: justify;
+}
+
+.col1 {
+  text-align: left;
+}
+
+.col1 a {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: aliceblue;
+  text-decoration: none;
+}
+
+.col1 a:hover {
+  color: #ffcc00;
+  border-bottom: 1px solid white;
+}
+
+.footer_section hr {
+  background-color: #ffcc00;
+  width: 40% !important;
+  margin-bottom: 1.5rem !important;
+}
+
+.footer_section a img {
+  text-decoration: none;
+  border: none;
+}
+
+.footer_section a {
+  text-decoration: none;
+}
+.logo {
+  text-decoration: none;
+  border: none;
+  display: block; /* Optional: helps ensure it behaves like a block element */
+}
+
+.line hr {
+  width: 100% !important;
+}
+
+.line p {
+  text-align: center;
+  margin-top: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+}
+
+.address {
+  max-width: 13rem;
+  padding-bottom: 1rem;
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.icon {
+  font-size: 26px;
+  color: white;
+  transition: transform 0.4s ease, color 0.3s ease;
+}
+
+.icon:hover {
+  transform: scale(1.4) rotate(8deg);
+}
+
+/* Individual color highlights */
+.icon.fb:hover {
+  color: #3b5998;
+}
+
+.icon.insta:hover {
+  color: #e1306c;
+}
+
+.icon.telegram:hover {
+  color: #0088cc;
+}
+
+.icon.google:hover {
+  color: #ea4335;
+}
+
+/* Responsive tweaks */
+@media (max-width: 1024px) {
+  .footer_section .row {
+    padding: 4rem 1rem;
+  }
+
+  .col1 h3, .col1 p {
+    padding-left: 1rem;
+  }
+
+  .col1 hr {
+    margin-left: 1.5rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .col1 {
+    margin: 0 !important;
+  }
+}
+
+@media (max-width: 430px) {
+  .logo_text {
+    margin: 1rem 0 !important;
+  }
+}

@@ -1,0 +1,98 @@
+.services-section {
+  background-color: #040b18;
+  color: white;
+  padding: 5rem 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+.services-title {
+  font-size: 3rem;
+  margin-bottom: 3rem;
+  font-weight: 500;
+  color: #d2e5ec;
+}
+
+.services-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.service-card {
+  background-color: rgba(255, 255, 255, 0.04);
+  border-radius: 16px;
+  padding: 2rem;
+  flex: 1 1 calc(33.333% - 2rem);
+  max-width: calc(33.333% - 2rem);
+  min-width: 280px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, #011025, #02113e, #4d4302);
+  z-index: 0;
+  opacity: 0.15;
+}
+
+.service-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 16px rgba(255, 222, 89, 0.401), 0 6px 36px rgba(0, 0, 0, 0.35);
+}
+
+.service-card:hover .icon {
+  color: #ffdf66;
+}
+
+.service-card .icon {
+  font-size: 2.5rem;
+  color: #d5a805;
+  margin-bottom: 1rem;
+  transition: color 0.3s ease;
+}
+
+.service-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #d4eaf5;
+}
+
+.service-card p {
+  font-size: 0.95rem;
+  color: #b2c6d1;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+/* Responsive: 2 cards per row on tablets */
+@media (max-width: 1024px) {
+  .service-card {
+    flex: 1 1 calc(50% - 2rem);
+    max-width: calc(50% - 2rem);
+  }
+}
+
+/* Responsive: 1 card per row on mobile */
+@media (max-width: 767px) {
+  .service-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}

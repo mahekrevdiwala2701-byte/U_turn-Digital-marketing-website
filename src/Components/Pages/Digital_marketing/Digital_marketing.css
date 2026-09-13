@@ -1,0 +1,345 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap');
+
+body, p {
+  font-family: 'Open Sans', sans-serif !important;
+}
+
+
+.about_sec{
+    background-color: #040b18;
+}
+
+.digi_section .hover_text{
+  left: 20%;
+}
+
+.faq_section{
+    background-color: #040b18;
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+    padding-left: 7rem;
+    padding-right: 7rem;
+}
+
+.faq_section h1{
+    color: #ffcc00;
+    font-size: 2.8rem;
+    padding-bottom: 2rem;
+}
+
+.Requirement2 ul{
+  list-style: circle;
+}
+
+.Requirement2 li{
+  padding-top: 0.3rem;
+}
+
+@media(max-width:770px)
+{
+    .faq_section{
+        padding-left: 2rem !important;
+        padding-right: 2rem !important;
+    }
+}
+
+.Requirement1,.Requirement2{
+    margin: 0;
+    padding: 0;
+    background-color: #040b18;
+}
+
+.req1{
+    margin: 5rem;
+    margin-left: 9rem;
+    margin-right: 9rem;
+    margin-bottom: 0;
+    width: 30rem;
+    height: 25rem;
+}
+
+.heading{
+    margin: 4rem;
+    margin-left: 0; 
+}
+
+.heading h1{
+    max-width: 30rem;
+    color: #ffcc00 !important;
+}
+
+.heading p,.heading2 p{
+    font-size: 0.9rem;
+    max-width: 30rem;
+    text-align: justify;
+    margin-top: 2rem;
+    font-weight: 200;
+    letter-spacing: 0.12rem;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.heading h1{
+    color: #ffcc00bd;
+}
+
+.heading hr{
+  width: 6rem;              
+  height: 0.2rem;            
+  background-color: #ffcc00; 
+  border: none;
+  border-radius: 3px;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.heading button{
+ background-color: #ffcc00;    
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.heading button a{
+  color: white;
+  text-decoration: none;
+}
+
+.heading button:hover{
+    background-color: white;
+}
+
+
+
+/* Requirement2 Styling - matches Requirement1 with image on right */
+.heading2 {
+  margin: 4rem;
+  margin-top: 3rem;
+}
+
+.heading2 h1 {
+  color: #ffcc00;
+  padding-top: 4rem;
+}
+
+.heading2 hr {
+  width: 6rem;
+  height: 0.2rem;
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 3px;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.heading2 p {
+  font-size: 0.9rem;
+  max-width: 30rem;
+  text-align: justify;
+  margin-top: 2rem;
+  font-weight: 200;
+  letter-spacing: 0.12rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.heading2 button {
+  background-color: #ffcc00;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.3rem;
+  transition: all 0.3s ease;
+}
+
+.heading2 a{
+  color: white;
+  text-decoration: none;
+}
+
+.heading2 button:hover,.heading button:hover{
+  background-color: white;
+  color: #040b18;
+}
+
+.Requirement2 .req2{
+    width: 33rem;
+    margin: 0;
+    margin-top: 8rem;
+}
+
+.Requirement2{
+    overflow: hidden;
+    padding-bottom: 5rem;
+}
+
+.Requirement2 .heading2{
+    margin-left: 10rem;
+}
+
+/* Responsive Image Alignment */
+@media (max-width: 769px) {
+  .heading2 {
+    margin: 2rem 1rem;
+    text-align: center;
+  }
+
+  .heading2 p {
+    text-align: justify;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .digi_section .Requirement1 p {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .digi_section .heading,.digi_section .heading2{
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+  }
+
+  .digi_section .heading button{
+    font-size: 1rem;
+  }
+
+  .req1 {
+    margin: 2rem auto;
+  }
+}
+
+
+@media(max-width:1025px)
+{
+  .digi_section .Requirement1 img{
+    margin: 1rem;
+    margin-top: 3rem;
+    margin-left: 3rem;
+    width: 26rem;
+  }
+  .digi_section .heading2{
+    margin-left: 5rem;
+    margin-right: 2rem;
+  }
+  .digi_section .Requirement2 img{
+    width: 26rem;
+    height: 26rem;
+  }
+  .faq{
+    margin-top: 10rem !important;
+  }
+  .digi_section .hover_text{
+    left: 35%;
+  }
+}
+
+@media(max-width:769px)
+{
+  .digi_section .Requirement1 img{
+    width: 20rem;
+    margin-top: 6.5rem;
+  }
+  .digi_section .heading{
+    margin-right: 2rem;
+  }
+
+  .digi_section .Requirement2 img{
+    width: 20rem;
+    margin-left: 2rem;
+  }
+
+  .digi_section .heading2{
+    margin-left: 2rem;
+    text-align: left;
+  }
+
+  .faq{
+    display: none;
+  } 
+}
+
+@media(max-width:431px)
+{
+  .digi_section .Requirement1{
+    margin: 2rem;
+  }
+  .digi_section .Requirement1 img{
+    margin-top: 0;
+    margin-left: 1rem;
+  }
+  .digi_section .heading{
+    margin: 0rem;
+  }
+  .digi_section .Requirement2 img{
+    margin-top: 0;
+    width: 22rem;
+    height: 20rem;
+  }
+  .digi_section .heading2 ul{
+    margin-left: 1.5rem;
+    text-align: justify;
+    margin-right: 1.5rem;
+  }
+}
+
+
+@media(max-width:376px)
+{
+  .digi_section .Requirement1 img{
+    width: 19rem;
+    margin-left: 0;
+  }
+  .digi_section .Requirement2 img{
+    width: 20rem;
+    height: 20rem;
+  }
+  .digi_section .Requirement2 .heading2{
+    margin: 2rem;
+    margin-right: 1rem;
+  } 
+  .digi_section .Requirement2 img{
+    margin-top: 0;
+    margin-left: 1rem;
+  }
+  .digi_section .Requirement2 li{
+    text-align: justify;
+  }
+  .digi_section .heading h1,.digi_section .heading2 h1{
+    font-size: 1.5rem;
+  }
+  .digi_section .slider h1{
+    font-size: 1.3rem;
+  }
+}
+
+@media(max-width:321px)
+{
+  .digi_section .Requirement1 img{
+    width: 16.5rem;
+    height: 15rem;
+  }
+  .digi_section .Requirement1 {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+  .digi_section .Requirement2 .heading2{
+    margin: 1rem;
+  }
+  .digi_section .Requirement2 img{
+    width: 16.5rem;
+  }
+}
+
+.Requirement1 hr,.Requirement2 hr,
+.Requirement1 p,.Requirement2 p,
+.Requirement1 button,.Requirement2 button
+{
+  margin-left: 2rem;
+}
+

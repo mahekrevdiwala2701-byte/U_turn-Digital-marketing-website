@@ -1,0 +1,384 @@
+.free_section h1,.free_heading h1{
+    color: #ffcc00dd;
+    text-align: center;
+    font-size: 3.5rem;
+    padding-bottom: 1rem;
+    padding-top: 3rem;
+}
+
+.form-wrapper h2,.free_heading h2{
+    max-width: 40rem;
+    margin: 0 auto;
+    text-align:center;
+    /* padding-top: 2rem; */
+}
+
+.free_heading hr{ 
+    margin: 2rem auto;
+    width: 30%;
+}
+
+.form-wrapper p,.free_heading p{
+    max-width: 45rem;
+    margin: 0 auto; 
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.free_section{
+      background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.5)),url('../../../assets/back\ -\ Copy.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+
+@import url("https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.contact_section {
+  font-family: "Mulish", sans-serif;
+  background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('../../../assets/back\ -\ Copy.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  padding-bottom: 4rem;
+}
+
+.form-wrapper {
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+}
+
+.contact-box {
+  background-color: rgba(28, 25, 41, 0.9);
+  max-width: 950px;  /* Increased width */
+  width: 95%;        /* Optional: slightly wider default */
+  color: white;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+.form-grid {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.form-control {
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: background 0.3s ease;
+}
+
+.form-control::placeholder {
+  color: #bbb;
+}
+
+.form-control:focus {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.btn-submit {
+  padding: 0.8rem 1rem;
+  background-color: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #4834d4;
+}
+
+.captcha-placeholder {
+  background: #fff;
+  color: #333;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  font-weight: bold;
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+.text-danger {
+  color: #ff6b6b;
+}
+
+.text-success {
+  color: #55efc4;
+}
+
+.add{
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    margin-left: 6rem;
+    margin-right: 6rem;
+}
+
+.contact-info-section {
+  background: black;
+  margin-left: 6rem;
+  margin-right: 6rem;
+}
+
+.info-box {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.divider {
+  width: 60px;
+  margin: 0 auto 1rem;
+  border-top: 3px solid #6c5ce7;
+}
+
+.info-box a:hover {
+  text-decoration: underline;
+  color: #a29bfe;
+}
+
+
+@media(max-width:431px)
+{
+    .contact-info-section{
+        margin-left: 2rem !important;
+        margin-right: 2rem !important;
+    }
+    .free_heading h2{
+      margin-left: 2rem;
+    }
+    .free_heading p{
+      margin: 1.3rem;
+      text-align: justify;
+    }
+}
+
+.double-row {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.double-row > div {
+  flex: 1 1 48%;
+  min-width: 240px;
+}
+
+
+.recaptcha-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 304px;
+  height: 78px;
+  border: 1px solid #d3d3d3;
+  border-radius: 3px;
+  background-color: #f9f9f9;
+  padding: 12px;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
+  font-family: Arial, sans-serif;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.recaptcha-checkbox {
+  display: none;
+}
+
+.custom-checkbox {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #666;
+  border-radius: 3px;
+  margin-right: 10px;
+  background-color: #fff;
+  position: relative;
+}
+
+.recaptcha-checkbox.checked + .custom-checkbox::after {
+  content: "✔";
+  font-size: 16px;
+  color: #3c763d;
+  position: absolute;
+  top: -3px;
+  left: 2px;
+  animation: bounceIn 0.4s ease;
+}
+
+.recaptcha-checkbox.loading + .custom-checkbox {
+  background: repeating-linear-gradient(
+    45deg,
+    #e0e0e0,
+    #e0e0e0 10px,
+    #f5f5f5 10px,
+    #f5f5f5 20px
+  );
+  animation: stripeAnim 0.4s linear infinite;
+}
+
+.recaptcha-text {
+  font-size: 16px;
+  color: #000;
+}
+
+.recaptcha-logo {
+  text-align: right;
+}
+
+.recaptcha-logo img {
+  width: 30px;
+  height: 30px;
+}
+
+.recaptcha-links {
+  font-size: 10px;
+  color: #555;
+}
+
+.recaptcha-links a {
+  text-decoration: none;
+  color: #555;
+  margin: 0 2px;
+}
+
+@keyframes stripeAnim {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 20px 0;
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    transform: scale(0.5);
+    opacity: 0.2;
+  }
+  60% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  flex: 1;
+  min-width: 250px;
+}
+
+.btn-submit {
+  background-color: #00aaff;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 1rem;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #0077cc;
+}
+
+.free_con_section .hover_text{
+  left: 15%;
+}
+
+@media(max-width:1025px)
+{
+  .free_con_section .hover_text{
+    left: 20%;
+  }
+}
+
+@media(max-width:769px)
+{
+  .free_con_section .hover_text{
+    left: 25%;
+  }
+  .free_heading h1{
+    font-size: 2.8rem !important;
+  }
+  .free_heading h2{
+    text-align: center;
+  }
+}
+
+@media(max-width:426px)
+{
+  .free_con_section .hover_text{
+    left: 35%;
+  }
+  .free_heading h1{
+    font-size: 2.5rem !important;
+  }
+  .free_heading h2{
+    margin-left: 0.2rem;
+    font-size: 1.5rem !important;
+  }
+}
+
+@media(max-width:376px)
+{
+  .free_heading h1{
+    font-size: 2.3rem !important;
+  }
+}
+
+@media(max-width:321px)
+{
+   .free_heading h1{
+    font-size: 2rem !important;
+  }
+  .free_heading h2{
+    font-size: 1.3rem !important;
+  }
+}
+
+@media(max-width:431px)
+{
+  .free_heading h2{
+    margin-left: 0.3rem !important;
+  }
+}

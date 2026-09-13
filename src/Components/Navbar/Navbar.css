@@ -1,0 +1,253 @@
+.custom_navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  /* background-color: transparent; */
+  background-color: rgba(255, 255, 255, 0.704) !important;
+  box-shadow: none !important;
+}
+
+/* Default (Transparent Navbar) – White Text */
+.custom_navbar .nav-link,
+.custom_navbar .nav-item a,
+.custom_navbar i {
+  color: black !important;
+}
+
+/* Logo */
+.logo {
+  height: 3.3rem;
+  width: 8rem;
+  margin-left: 3rem;
+  margin-top: 0.5rem;
+}
+
+/* Nav Items */
+.navbar-nav {
+  gap: 1.5rem;
+}
+
+.nav-item a {
+  font-size: 1.3rem;
+  font-weight: 900;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+/* Hover Effect */
+.nav-link:hover {
+  color: #ffcc00 !important;
+  border-bottom: 2px solid white !important;
+}
+
+/* Scroll State – White Background, Black Text */
+.navbar_wrap.scroll_on {
+  background-color: rgba(255, 255, 255, 0.96);
+}
+
+.navbar_wrap.scroll_on .nav-item a,
+.navbar_wrap.scroll_on .nav-link,
+.navbar_wrap.scroll_on i {
+  color: black !important;
+}
+
+.navbar_wrap.scroll_on .nav-link:hover {
+  color: #ffcc00 !important;
+  border-bottom: 2px solid black !important;
+}
+
+/* DROPDOWN DEFAULTS - WHITE BG */
+.dropdown-menu {
+  background-color: white;
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.dropdown-menu .dropdown-item {
+  color: black !important;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  color: #ffcc00 !important;
+  background-color: #f1f1f1;
+}
+
+/* DARK MODE DROPDOWN (for transparent nav) */
+.navbar_wrap:not(.scroll_on) .dropdown-menu {
+  /* background-color: black; */
+  background-color: #f1f1f1;
+}
+
+.navbar_wrap:not(.scroll_on) .dropdown-menu .dropdown-item {
+  color: white ;
+}
+
+.navbar_wrap:not(.scroll_on) .dropdown-menu .dropdown-item:hover {
+  color: #ffcc00 !important;
+}
+
+/* Offcanvas menu (mobile) default */
+.offcanvas {
+  background-color: white !important;
+  color: black !important;
+}
+
+.offcanvas .nav-link {
+  color: black !important;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.offcanvas .nav-link:hover {
+  color: #ffcc00 !important;
+  border: 0 !important;
+}
+
+/* ✅ Offcanvas when open – white background, black text */
+.offcanvas.show {
+  background-color: white !important;
+  color: black !important;
+}
+
+.offcanvas.show .nav-link {
+  color: black !important;
+}
+
+.offcanvas.show .nav-link:hover {
+  color: #ffcc00 !important;
+  background-color: #222 !important;
+}
+
+/* Responsive Logo */
+@media (max-width: 1024px) {
+  .logo {
+    width: 7.5rem !important;
+    height: 4.5rem !important;
+  }
+  .navbar_wrap:not(.scroll_on) .dropdown-menu{
+    background-color: #f1f1f1;
+  }
+}
+
+@media (max-width: 770px) {
+  .logo {
+    margin-left: 1.5rem !important;
+  }
+}
+
+@media (max-width: 431px) {
+  .logo {
+    width: 6rem !important;
+    height: 3.5rem !important;
+  }
+}
+
+@media (max-width: 375px) {
+  .logo {
+    margin-left: 0.5rem !important;
+  }
+}
+
+/* Show dropdown on hover for desktop */
+@media (min-width: 992px) {
+  .navbar-nav .dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+  }
+}
+
+/* Remove the caret icon from the offcanvas services nav-link */
+.offcanvas .nav-item.dropdown > a > i {
+  display: none !important;
+}
+
+/* Style the toggle icon (+ / -) */
+.toggle-icon {
+  font-size: 1.8rem;
+  font-weight: 900;
+  line-height: 1;
+  user-select: none;
+  margin-left: 0.5rem;
+  color: #222;
+}
+
+/* Hide toggle icon on desktop (width >= 1440px) */
+@media (min-width: 1440px) {
+  .toggle-icon {
+    display: none !important;
+  }
+}
+
+/* Show toggle icon only on mobile / tablet (width < 1440px) */
+@media (max-width: 1439px) {
+  .toggle-icon {
+    display: inline-block;
+  }
+}
+
+/* Dropdown menu in offcanvas */
+.offcanvas .dropdown-menu {
+  position: static; /* keep it inside flow */
+  box-shadow: none;
+  border-radius: 0;
+  background-color: transparent;
+  padding-left: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.offcanvas .dropdown-item {
+  padding-left: 1rem;
+  color: black !important;
+  font-size: 1rem ;
+}
+
+.navbar_wrap:not(.scroll_on) .dropdown-menu .dropdown-item{
+  color: black !important;
+}
+
+/* Show dropdown on desktop on hover only */
+@media (min-width: 992px) {
+  .navbar-nav .dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 1439px) {
+  .toggle-icon {
+    display: inline-block;
+  }
+}
+
+/* Existing rule: dark hover bg on offcanvas when open */
+.offcanvas.show .nav-link:hover {
+  color: #ffcc00 !important;
+  background-color: #222 !important;
+}
+
+/* Override for <= 1024px: remove dark bg on hover */
+@media (max-width: 1024px) {
+  .offcanvas.show .nav-link:hover {
+    background-color: transparent !important;
+    color: #ffcc00 !important;
+  }
+}
+
+@media (min-width: 1440px) {
+  .toggle-icon {
+    display: none !important;
+  }
+}
+
+
+/* existing styles above ... */
+
+.navbar_wrap.scroll_on .dropdown-menu {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+}
+

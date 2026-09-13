@@ -1,0 +1,140 @@
+.branding_section .heading{
+    margin-left: 4rem;
+}
+
+.branding_section .Requirement1 h1{
+    font-size: 2rem;
+}
+
+.branding_section .Requirement2 img{
+    height: 35rem;
+    width: 35rem;
+    margin-left: 2rem;
+    margin-top: 8rem;
+}
+
+.branding_section .hover_text{
+    left: 15%;
+}
+
+.branding_section .Requirement1 img{
+    margin-top: 3.5rem;
+}
+
+@media(max-width:1024px)
+{
+    .branding_section .Requirement1 img{
+        width: 24rem;
+    }
+    .branding_section .heading2{
+        margin-left: 4rem;
+        margin-top: 3rem;
+        margin-right: 2rem;
+    }
+    .branding_section .Requirement2 img{
+        width: 25rem;
+    }
+    .branding_section .hover_text{
+        left: 20%;
+    }
+}
+
+@media(max-width:769px)
+{
+    .branding_section .Requirement1 img{
+        width: 23rem;
+        margin-left: 2rem;
+        margin-top: 7rem;
+    }
+    .branding_section .heading,.branding_section .heading2{
+        margin-right: 1rem;
+        margin-left: 1rem;
+    }
+    .branding_section .Requirement2 img{
+        width: 20rem;
+        height: 25rem;
+        margin-top: 7rem;
+    }
+
+    .branding_section .heading2 h1,.branding_section .heading2 h1{
+        font-size: 1.2rem;
+        text-align: left;
+    }
+    .branding_section .heading2 p{
+        margin-left: 0;
+        font-size: 0.7rem;
+    }
+    .branding_section .hover_text{
+        left: 25%;
+    }
+    .branding_section button{
+        font-size: 1rem;
+    }
+}
+
+@media(max-width:431px)
+{
+    .branding_section .Requirement1 img{
+        margin-right: 0;
+        width: 22rem;
+        height: 20rem;
+    }
+    .branding_section .heading{
+        margin-top: 0;
+        /* margin-left: 2rem; */   
+    }
+    .branding_section .Requirement2 p,.branding_section .Requirement1 p{
+        margin-left: 0 !important;
+    }
+    .branding_section .Requirement1 h1,.branding_section .Requirement2 h1{
+        font-size: 1.5rem;
+    }
+    .branding_section .heading p{
+        font-size: 0.7rem;
+    }
+    .branding_section .Requirement2 img{
+        margin-top: 0;
+        height:18rem;
+    }
+    .branding_section .heading2{
+        margin-bottom: 0;
+    }
+    .branding_section .hover_text{
+        left: 30%;
+    }
+}
+
+@media(max-width:376px)
+{
+    .branding_section .Requirement1 img{
+        width: 18rem;
+        margin-top: 2rem;
+        height: 18rem;
+    }
+    .branding_section .Requirement2 img{
+        width: 18rem;
+        height: 18rem;
+    }
+    .branding_section .heading h1,.branding_section .heading2 h1{
+        font-size: 1.2rem;
+    }
+    .branding_section .faq_section h1{
+        font-size: 1.6rem;
+    }
+}
+
+@media(max-width:321px)
+{
+    .branding_section .Requirement1 img{
+        width: 15rem;
+    }
+    .branding_section .Requirement2 img{
+        width: 15rem;
+    }
+    .branding_section .hover_text{
+        left: 38%;
+    }
+    .branding_section button{
+        font-size: 0.8rem;
+    }
+}

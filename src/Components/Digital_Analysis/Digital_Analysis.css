@@ -1,0 +1,135 @@
+.Digital_Analysis {
+  background-color: #040b18;
+  color: #edebeb;
+  padding-bottom: 5rem;
+  padding-top: 5rem;
+}
+
+.Digital_Analysis h1 {
+  padding-top: 1rem;
+  margin: 0 auto;
+  max-width: 60rem;
+  padding-bottom: 5rem;
+  margin-bottom: 0;
+  font-weight: 900;
+}
+
+.ana_padding {
+  margin: 15rem;
+  margin-top: 3rem;
+  margin-bottom: 0;
+}
+
+/* Container for background image and zoom effect */
+.digital_text {
+  position: relative;
+  height: 35rem;
+  width: 100%;
+  overflow: hidden;
+  cursor: pointer;
+  transform: scale(1);
+  transition: transform 0.5s ease;
+  background: url('../../assets/ana_2.jpg') center center / cover no-repeat;
+}
+
+/* Zoom out image on hover */
+.digital_text:hover {
+  transform: scale(0.95);
+}
+
+/* Hidden overlay initially */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(75, 75, 75, 0.6), rgba(0, 0, 0, 0.4));
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: 1;
+}
+
+/* Pop-up title, hidden by default */
+.hover_title {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 800;
+  opacity: 0;
+  z-index: 2;
+  transition: all 0.5s ease;
+  text-align: center;
+  pointer-events: none;
+}
+
+/* Show overlay and text on hover */
+.digital_text:hover .overlay {
+  opacity: 1;
+}
+
+.digital_text:hover .hover_title {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* Button style - reset all and customize */
+.hover_title button {
+  all: unset;
+  color: white;
+  font-size: 2rem;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  pointer-events: auto;
+  padding-top: 3rem;
+  text-align: center;
+}
+
+/* Underline effect */
+.hover_title button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0%;
+  background: black;
+  transition: width 0.3s ease;
+}
+
+/* On hover: underline grows */
+.hover_title button:hover::after {
+  width: 100%;
+}
+
+/* On hover */
+.hover_title button:hover {
+  color: black;
+  font-weight: 800;
+}
+
+/* Icon animation */
+.hover_title button i {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.hover_title button:hover i {
+  transform: translateX(6px);
+  color: black;
+}
+
+/* Responsive design */
+@media(max-width: 1024px) {
+  .ana_padding {
+    margin: 5rem;
+    margin-bottom: 0;
+    margin-top: 0;
+  }
+}
+
+@media(max-width: 426px) {
+  .ana_padding {
+    margin: 1rem;
+  }
+}

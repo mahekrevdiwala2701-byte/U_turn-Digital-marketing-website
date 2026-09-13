@@ -1,0 +1,148 @@
+.manage_section .Requirement1 img{
+    width: 35rem;
+}
+
+.manage_section .heading{
+    margin-top: 5rem;
+}
+
+.manage_section .heading2{
+    margin-top: 4rem;
+}
+
+.manage_section .Requirement2 img{
+    height: 25rem;
+    width: 35rem;
+    margin-top: 9rem;
+}
+
+.manage_section .hover_text{
+    left: 15%;
+}
+
+@media(max-width:1025px)
+{
+    .manage_section .Requirement1 img{
+        width: 27rem;
+        margin-left: 2rem;
+    }
+    .manage_section .Requirement2 .heading2{
+        margin-left: 2rem;
+    }
+    .manage_section .Requirement2 img{
+        width: 25rem;
+    }
+    .manage_section .hover_text{
+        left: 20%;
+    }
+    .manage_section .heading h1,.manage_section .heading2 h1{
+        font-size: 1.8rem;
+    }
+}
+
+@media(max-width:769px)
+{
+    .manage_section .Requirement1 .heading{
+        margin-right: 2rem;
+    }
+    .manage_section .Requirement1 p,.manage_section .Requirement2 p{
+        margin-left: 0;
+    }
+    .manage_section .Requirement1 img{
+        width: 20rem;
+        height: 25rem;
+        margin-top: 9rem;
+    }
+    .manage_section .Requirement2 img{
+        margin-left: 2rem;
+        width: 20rem;
+        height: 20rem;
+        margin-top: 10rem;
+    }
+    .manage_section h1{
+        text-align: left;
+    }
+    .manage_section .hover_text{
+        left: 30%;
+    }
+    .manage_section .slider h1{
+        text-align: center;
+    }
+}
+
+@media(max-width:431px)
+{
+    .manage_section .Requirement1 img{
+        margin-right: 0;
+        margin-left: 3rem;
+        margin-bottom: 0;
+        margin-top: 3rem;
+    }
+    .manage_section .Requirement1 .heading{
+        margin: 2.5rem;
+    }
+    .manage_section .Requirement1 h1,.manage_section .Requirement2 h1{
+        font-size: 1.4rem;
+    }
+    .manage_section .Requirement2 img{
+        margin-top: 1rem;
+        margin-left: 3rem;
+    }
+    .manage_section .hover_text{
+        left: 38%;
+    }
+    .manage_section .w3{
+        height: 350px;
+    }
+    .manage_section .w3 h1{
+        margin-top: 2rem;
+    }
+    .manage_section .faq_section h1{
+        text-align: center;
+        font-size: 1.6rem;
+    }
+}
+
+@media(max-width:376px)
+{
+    .manage_section .Requirement1 img{
+        margin-left: 1.3rem;
+        height: 19rem;
+    }
+    .manage_section .Requirement1 .heading{
+        margin: 1.3rem;
+    }
+    .manage_section .Requirement2 img{
+        margin-left: 1rem;
+    }
+    .manage_section button{
+        font-size: 1rem;
+    }
+    .manage_section .Requirement1 p,.manage_section .Requirement2 p{
+        font-size: 0.8rem;
+    }
+    .Requirement1 h1,.Requirement2 h1{
+        text-align: justify;
+    }
+}
+
+@media(max-width:321px)
+{
+    .manage_section .Requirement1 img{
+        margin-left: 1rem;
+        width: 17rem;
+    }
+    .manage_section .Requirement2 img{
+        width: 17rem;
+    }
+    .data p{
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    .manage_section .heading2,.manage_section .heading2 h1 {
+        margin-top: 1rem;
+    }
+    .manage_section .faq_section h1{
+        font-size: 1.3rem;
+    }
+}
