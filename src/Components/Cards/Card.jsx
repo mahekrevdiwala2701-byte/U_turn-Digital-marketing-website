@@ -5,7 +5,6 @@ import {
   FaPalette,
   FaFacebookSquare,
   FaSearch,
-  FaChartLine,
   FaShareAlt,
 } from "react-icons/fa";
 import { SiGoogleads } from "react-icons/si";

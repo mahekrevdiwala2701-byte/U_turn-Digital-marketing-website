@@ -6,48 +6,16 @@ import ScrollToTop from "../../ScrollToTop/ScrollToTop";
 import why_we1 from "../../../assets/why_we1.jpg";
 import { motion } from "framer-motion";
 import why_we2 from "../../../assets/ideas.png";
-import { FaInstagram, FaYoutube, FaLinkedin, FaGoogle } from "react-icons/fa";
-import { FaBullseye, FaRocket, FaHandsHelping } from "react-icons/fa";
 import mission from "../../../assets/mission.png";
 import vission from "../../../assets/vision.png";
 import Icons from "../../icons/icons";
 import { Link } from "react-router-dom";
-
-const missionVariants = {
-  hidden: { opacity: 0, y: 50 },
-  visible: (i) => ({
-    opacity: 1,
-    y: 0,
-    transition: { delay: i * 0.3, duration: 0.6, type: "spring" },
-  }),
-};
 
 const fadeInUp = {
   initial: { opacity: 0, y: 60 },
   whileInView: { opacity: 1, y: 0 },
   transition: { duration: 0.7, ease: "easeOut" },
 };
-
-const missionPoints = [
-  {
-    icon: <FaBullseye />,
-    title: "Exceed Expectations",
-    description:
-      "Go beyond software to provide Web solutions that transform data into knowledge and help clients solve real problems.",
-  },
-  {
-    icon: <FaRocket />,
-    title: "Fuel Business Growth",
-    description:
-      "Enhance business growth with creative design and market-defining solutions that offer lasting competitive advantages.",
-  },
-  {
-    icon: <FaHandsHelping />,
-    title: "Empower Society",
-    description:
-      "Offer ideal platforms for corporations, networks, and agencies to create sustainable and impactful development.",
-  },
-];
 
 const About_us = () => {
   return (

@@ -1,6 +1,5 @@
 import React, { useEffect } from "react";
 import "./Counting.css";
-import back from "../../assets/back.png";
 import { motion } from "framer-motion";
 
 const Counting = () => {

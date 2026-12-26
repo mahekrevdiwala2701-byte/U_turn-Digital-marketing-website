@@ -111,7 +111,7 @@ const Navbar = (props) => {
                 {/* Services with toggle */}
                 <li className="nav-item dropdown" ref={dropdownRef}>
                   <a
-                    href="#"
+                    href="#services"
                     className="nav-link d-flex justify-content-between align-items-center"
                     onClick={toggleOffcanvasServices}
                     aria-expanded={offcanvasServicesOpen}

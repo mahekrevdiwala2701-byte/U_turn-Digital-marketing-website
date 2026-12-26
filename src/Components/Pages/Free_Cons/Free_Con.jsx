@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import "./Free_Con.css";
 import Navbar from "../../Navbar/Navbar";
 import Footer from "../../Footer/Footer";
@@ -264,7 +265,7 @@ const Free_Con = () => {
                     alt="reCAPTCHA logo"
                   />
                   <div className="recaptcha-links">
-                    <a href="#">Privacy</a> · <a href="#">Terms</a>
+                    <Link to="/Privacy">Privacy</Link> · <Link to="/Terms_Con">Terms</Link>
                   </div>
                 </div>
               </div>

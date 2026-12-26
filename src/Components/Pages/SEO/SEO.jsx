@@ -3,16 +3,10 @@ import "./SEO.css";
 import Navbar from "../../Navbar/Navbar";
 import ScrollToTop from "../../ScrollToTop/ScrollToTop";
 import Footer from "../../Footer/Footer";
-import ex from "../../../assets/expertise.png";
 import SEO from "../../../assets/SEO_1.png";
 import vission from "../../../assets/social_media1.avif";
 import faq from "../../../assets/faq.jpg";
-import Faq from "../../Faq/Faq";
-import Accordion from "@mui/material/Accordion";
-import AccordionSummary from "@mui/material/AccordionSummary";
-import AccordionDetails from "@mui/material/AccordionDetails";
-import Typography from "@mui/material/Typography";
-import ArrowDownwardIcon from "@mui/icons-material/ArrowDownward";
+import "../../Faq/Faq.css";
 import { motion } from "framer-motion";
 import Icons from "../../icons/icons";
 

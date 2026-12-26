@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import "./Contact.css";
 import Navbar from "../../Navbar/Navbar";
 import Footer from "../../Footer/Footer";
@@ -235,7 +236,7 @@ const Contact = () => {
                     alt="reCAPTCHA logo"
                   />
                   <div className="recaptcha-links">
-                    <a href="#">Privacy</a> · <a href="#">Terms</a>
+                    <Link to="/Privacy">Privacy</Link> · <Link to="/Terms_Con">Terms</Link>
                   </div>
                 </div>
               </div>
@@ -287,7 +288,7 @@ const Contact = () => {
                   href="mailto:hello@uturnmedia.in"
                   className="text-decoration-none text-white"
                 >
-                  <a href="mailto:hello@uturnmedia.in"></a>hello@uturnmedia.in
+                  hello@uturnmedia.in
                 </a>
               </p>
             </div>
